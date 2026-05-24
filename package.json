@@ -1,0 +1,11 @@
+{
+  "name": "salesforce-project",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Minimal Salesforce DX project scaffold.",
+  "scripts": {
+    "org:display": "sf org display",
+    "project:deploy": "sf project deploy start",
+    "project:retrieve": "sf project retrieve start"
+  }
+}

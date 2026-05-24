@@ -1,0 +1,5 @@
+SELECT Id, Name, Client_Code__c, Type__c, Assets_Under_Management__c, Charge_Rate__c, Annual_Revenue__c, CreatedDate
+FROM Customer_Data__c
+WHERE Type__c = 'Endowment'
+AND Charge_Rate__c > 0.10
+ORDER BY Annual_Revenue__c DESC

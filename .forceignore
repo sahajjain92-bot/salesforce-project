@@ -1,0 +1,3 @@
+**/*.dup
+**/profiles/*.profile
+**/package.xml
